@@ -14,9 +14,9 @@ from anyrun_module import AnyRun
 
 
 pd.set_option('display.max_rows', None)
-API_key_vt = 'f5022e7e50683a6869b5da5a4d1a94a6f440996c5955441954f6ed08fdba954e' # API VirusTotal
-API_key_kt = 'FSvcSmidS2SoQaX070oWvg=='                                         # API Kaspersky threat
-anyrun = AnyRun('jkPKkY8EnWGpu8csgAFoeJpKEeWNyn7dZY5EzTjk')
+API_key_vt = '' # API VirusTotal
+API_key_kt = ''                                         # API Kaspersky threat
+anyrun = AnyRun('')
 
 target = input ("Url,IP,domain or file hash: ")
 

@@ -5,20 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4bbfa417-66e1-414b-baeb-eacbd74e7c70" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/SocScript.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/analys_vt.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/anyrun_module.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/det_rel_vt.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/domainorurl_kt.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hash_kt.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hash_vt.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ip_kt.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
